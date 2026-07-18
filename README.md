@@ -21,7 +21,6 @@ portfolio/
 │── style.css
 └── README.md
 ```
-
 ## 👀 How to View
 
 You can access the portfolio using [link],feel free to explore and get in touch
