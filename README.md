@@ -6,7 +6,7 @@ A simple personal portfolio website built using **HTML** and **CSS**. It include
 
 - Home page
 - Contact page
-- 
+-  
 ## 🛠️ Technologies Used
 
 - HTML
